@@ -38,3 +38,9 @@ target/
 .classpath
 .project
 *.zip
+
+
+
+/target
+/.idea
+*.log
