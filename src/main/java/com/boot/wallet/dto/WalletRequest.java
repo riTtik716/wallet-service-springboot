@@ -5,18 +5,18 @@ import java.util.UUID;
 
 public class WalletRequest {
 
-	private Long walletId;
+	private UUID walletId;
 //    private String operationType; 
     private BigDecimal amount;
    
     public WalletRequest() {
     }
 
-    public Long getWalletId() {
+    public UUID getWalletId() {
         return walletId;
     }
 
-    public void setWalletId(Long walletId) {
+    public void setWalletId(UUID walletId) {
         this.walletId = walletId;
     }
 

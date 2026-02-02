@@ -6,15 +6,15 @@ import java.util.UUID;
 public class WalletResponse {
 
 
-    private Long walletId;
+    private UUID walletId;
     private BigDecimal balance;
 
-    public WalletResponse(Long walletId, BigDecimal balance) {
+    public WalletResponse(UUID walletId, BigDecimal balance) {
         this.walletId = walletId;
         this.balance = balance;
     }
 
-    public Long getWalletId() {
+    public UUID getWalletId() {
         return walletId;
     }
 
